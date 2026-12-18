@@ -1,0 +1,65 @@
+{
+  "username": "omotech360",
+  "headerName": "SADIQ",
+  "role": "Senior software engineer building web platforms for UK and Nigerian businesses",
+  "location": "Abuja, Nigeria",
+
+  "photo": {
+    "file": "profile/photo.jpg",
+    "crop": { "x": 0.5, "y": 0.45, "size": 0.8 },
+    "note": "Put a photo at profile/photo.jpg. crop x/y = centre of your face (0-1), size = share of the shorter side. With no photo, the GitHub avatar downloaded by fetch.mjs is used."
+  },
+
+  "about": [
+    { "message": "feat: building a real estate ERP for Golden Gateway Properties", "date": "today" },
+    { "message": "learn: Drizzle ORM on serverless Postgres", "date": "this week" },
+    { "message": "ship: simple-member-directory WordPress plugin", "date": "last month" },
+    { "message": "init: started writing code for the web", "date": "2009" }
+  ],
+
+  "stack": [
+    "Node.js", "Express", "React", "Vite", "TypeScript", "PostgreSQL", "Drizzle", "PHP",
+    "Laravel", "WordPress", "MySQL", "Python", "R", "Power BI", "Hostinger", "Git"
+  ],
+
+  "projects": [
+    {
+      "name": "simple-member-directory",
+      "link": "https://github.com/omotech360/simple-member-directory",
+      "description": "Searchable WordPress member directory plugin with a custom post type and an indexed MySQL table.",
+      "language": "PHP",
+      "tags": ["wordpress", "plugin", "mysql"]
+    },
+    {
+      "name": "statecare-uk",
+      "link": "https://statecare.uk",
+      "description": "Website and database for a UK care provider, tuned for speed and easy content updates.",
+      "language": "PHP",
+      "tags": ["healthcare", "uk", "performance"]
+    },
+    {
+      "name": "ggp-erp",
+      "link": "https://github.com/omotech360",
+      "description": "Real estate ERP for Golden Gateway Properties: listings, clients, payments and reports.",
+      "language": "TypeScript",
+      "tags": ["erp", "react", "postgres"]
+    },
+    {
+      "name": "therapeutic-touches",
+      "link": "https://github.com/omotech360",
+      "description": "Booking platform for a massage studio with schedules, therapists and online bookings.",
+      "language": "JavaScript",
+      "tags": ["booking", "node", "react"]
+    }
+  ],
+
+  "links": [
+    { "label": "Instagram", "icon": "instagram", "url": "https://instagram.com/YOUR_HANDLE" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/omotech360" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/YOUR_HANDLE" },
+    { "label": "Email", "icon": "email", "url": "mailto:YOU@omotech360.com" }
+  ],
+
+  "website": "https://omotech360.com",
+  "loopSeconds": 12
+}
